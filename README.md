@@ -8,17 +8,7 @@
 
 ---
 
-## 🖥️ whoami
-
-```bash
-yuri@latveria:~$ whoami
-Yuri Ventura @ Headnet • Guarujá/Santos, BR
-
-yuri@latveria:~$ ./foco-atual
-TI • Suporte • Segurança • Automação em Python
-```
-
-Profissional de TI com formação em Sistemas de Informação (UNISANTA, 2022), atualmente cursando duas pós-graduações EAD na Uninter: **Gestão da Tecnologia da Informação** e **Segurança e Defesa Cibernética**. Desenvolvo automações e projetos próprios em Python — o principal deles é o **Loki Bot**.
+<img width="100%" src="painel-sobre.png" alt="Sobre">
 
 ---
 
@@ -30,21 +20,13 @@ Profissional de TI com formação em Sistemas de Informação (UNISANTA, 2022), 
 
 ---
 
-## 📌 Projeto em destaque
+<img width="100%" src="painel-projetos.png" alt="Projetos em destaque">
 
-### 🤖 [Loki Bot](https://github.com/yventura/Loki-bot)
-Bot de Discord em Python: música via Lavalink com failover automático de nós, RPG em grupo, monitor de lives da Twitch e automação de servidor — rodando 24/7, com suíte de 119 testes.
-
-Outros projetos: **[soc-relatorios-pmg](https://github.com/yventura/soc-relatorios-pmg)** (sistema de relatórios SOC/PMG) e o jogo browser **Aincrad**, inspirado em Sword Art Online.
+**Links:** [Loki Bot](https://github.com/yventura/Loki-bot) • [soc-relatorios-pmg](https://github.com/yventura/soc-relatorios-pmg)
 
 ---
 
-## 🎓 Formação
-
-- **Sistemas de Informação** — UNISANTA (2022)
-- **Pós-graduação em Gestão da Tecnologia da Informação** — Uninter (em andamento)
-- **Pós-graduação em Segurança e Defesa Cibernética** — Uninter (em andamento)
-- Nano Courses FIAP em Cibersegurança
+<img width="100%" src="painel-formacao.png" alt="Formação">
 
 ---
 
@@ -59,27 +41,22 @@ Outros projetos: **[soc-relatorios-pmg](https://github.com/yventura/soc-relatori
   <img src="https://streak-stats.demolab.com?user=yventura&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950" alt="Sequência de contribuições">
 </p>
 
+---
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yventura/yventura/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yventura/yventura/output/github-contribution-grid-snake.svg">
-    <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/yventura/yventura/output/github-contribution-grid-snake-dark.svg">
-  </picture>
+  <img src="https://raw.githubusercontent.com/yventura/yventura/output/github-snake.svg" alt="snake">
 </p>
 
 ---
 
 ## 📫 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yuri%20Ventura-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yventura)
-
-[![GitHub](https://img.shields.io/badge/GitHub-yventura-black?style=for-the-badge&logo=github)](https://github.com/yventura)
-
-[![Email](https://img.shields.io/badge/Email-Contato-red?style=for-the-badge&logo=gmail)](mailto:yuri.ventura46@gmail.com)
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yventura&label=Visitas+ao+perfil&color=1f6f43&style=flat" alt="Contador de visitas">
+  <a href="https://www.linkedin.com/in/yuri-ventura-pereira-ruiz/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://discord.com/users/1057684412435828776"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="mailto:yuri.ventura.pereira@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 </p>
 
-<br>
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00c853&height=120&section=footer"/>
+---
+
+<p align="center"><i>“A segurança não é um produto, é um processo.” — Bruce Schneier</i></p>
