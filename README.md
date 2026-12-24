@@ -1,16 +1,9 @@
 <p align="center">
-  <img src="banner-doutor-destino.webp" alt="Yuri Ventura — Latvéria">
+  <img src="cabecalho-github.png" alt="Yuri Ventura — Latvéria">
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&color=3FB950&center=true&vCenter=true&width=640&lines=Yuri+Ventura+%40+Headnet;Suporte+%26+Seguran%C3%A7a+da+Informa%C3%A7%C3%A3o;Desenvolvedor+do+Loki+Bot;P%C3%B3s-graduando+em+Seguran%C3%A7a+e+Defesa+Cibern%C3%A9tica" alt="Frases rotativas">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Suporte_&_Sistemas-12261a?style=for-the-badge&logoColor=7ee787&color=12261a" alt="Suporte e Sistemas">
-  <img src="https://img.shields.io/badge/Seguran%C3%A7a_da_Informa%C3%A7%C3%A3o-12261a?style=for-the-badge&color=12261a" alt="Segurança da Informação">
-  <img src="https://img.shields.io/badge/P%C3%B3s_em_Gest%C3%A3o_de_TI-12261a?style=for-the-badge&color=12261a" alt="Pós em Gestão de TI">
-  <img src="https://img.shields.io/badge/P%C3%B3s_em_Seg._e_Defesa_Cibern%C3%A9tica-12261a?style=for-the-badge&color=12261a" alt="Pós em Segurança e Defesa Cibernética">
 </p>
 
 ---
