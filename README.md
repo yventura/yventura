@@ -80,3 +80,6 @@ Outros projetos: **[soc-relatorios-pmg](https://github.com/yventura/soc-relatori
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=yventura&label=Visitas+ao+perfil&color=1f6f43&style=flat" alt="Contador de visitas">
 </p>
+
+<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00c853&height=120&section=footer"/>
