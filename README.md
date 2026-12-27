@@ -33,8 +33,8 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=yventura&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yventura&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Linguagens mais usadas">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=yventura&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" alt="Estatísticas do GitHub">
+  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=yventura&layout=compact&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" alt="Linguagens mais usadas">
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yventura/yventura/output/github-snake.svg" alt="snake">
+  <img src="https://raw.githubusercontent.com/yventura/yventura/output/github-contribution-grid-snake-dark.svg" alt="snake">
 </p>
 
 ---
